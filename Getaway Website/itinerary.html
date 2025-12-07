@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Getaway</title>
+         <link rel="stylesheet" href="styles.css">
+         <script src="script.js"></script>
+         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/dark.css">
+</head>
+<body>
+    <h1>Itinerary</h1>
+
+          <nav>
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="itinerary.html">Itinerary</a></li>
+               <li><a href="budget.html">Budgeting</a></li>
+               <li><a href="contact.html">Contact</a></li>
+            </ul>
+         </nav>
+
+         <div class="content">
+
+         <div class="left">
+         <div class="calendar_border">
+            <div class="calendar">
+               <div class="header">
+                  <button id="prevBtn">
+                     <i class="fa-solid fa-chevron-left>"><</i>
+                  </button>
+                  <h2 id="monthYear"></h2>
+                  <button id="nextBtn">
+                     <i class="fa-solid fa-chevron-right>">></i>
+                  </button>
+               </div>
+
+               <div class="days">
+                  <div class="day">Mon</div>
+                  <div class="day">Tue</div>
+                  <div class="day">Wed</div>
+                  <div class="day">Thu</div>
+                  <div class="day">Fri</div>
+                  <div class="day">Sat</div>
+                  <div class="day">Sun</div>
+               </div>
+               <div class="dates" id="dates"></div>
+            </div>
+         </div>
+         </div>
+
+      
+         <section class="right">
+         <div id="itinerary">
+            <h1 id="destinationDisplay"></h1>
+            <h2 id="selectedDate">Select a date</h2>
+            <textarea id="itineraryDetails" placeholder="Enter itinerary..."></textarea>
+             </section>
+         </div>
+
+
+
+      </div>
+         <script src="itinerary.js"></script>
+</body>
+</html>

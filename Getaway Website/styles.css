@@ -1,0 +1,175 @@
+
+
+* {
+    margin: 0;
+    padding:0;
+}
+
+nav{
+    background: black;
+    padding: 1 rem;
+
+}
+
+nav ul{
+    list-style-type: none;
+    margin:0;
+    padding:0;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav ul lij{
+    display: inline;
+
+}
+
+nav ul li a{
+    color: white
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+
+}
+
+.calendar_border {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 50px;
+}
+
+.calendar {
+    width: 380px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background: rgb(18, 54, 133);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+
+}
+.header button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 10%;
+}
+
+.days{
+    display: grid;
+    grid-template-columns: repeat(7,1fr); 
+}
+
+.day{
+    text-align: center;
+    padding: 5px;
+    color: antiquewhite;
+    font-weight: 500;
+}
+
+.dates {
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    gap:5px;
+}
+
+.date {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;   
+}
+
+
+.budget-tracker{
+    border-collapse:collapse;
+    min-width: 1000px;
+}
+
+.budget-tracker *{
+    font-family: sans-serif;
+}
+
+.budget-tracker th{
+    text-align: left;
+    padding: 10px 30px;
+    border-bottom: 2px solid;  
+}
+
+.budget-tracker td{
+    padding: 5px;
+}
+
+.input,
+.delete-entry{
+    height: 40px;
+    font-size: 13px;
+    padding: 0px 10px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.input-description{
+    width: 140px;
+}
+
+.input-type{
+    width:140px;
+}
+
+.input{
+    border:1px solid;
+    border-radius: 5px;
+    outline: none;
+}
+
+.delete-entry{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    background: none;
+    border: none;
+    color:red;
+    cursor: pointer;
+}
+
+form{
+    flex:1;
+
+}
+section{
+    display: flex;
+    flex:1;
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+}
+
+.submit{
+    font-size: 24pt;
+}
+
+.selected {
+  background-color: #444;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+#itinerary {
+  display: flex;
+  flex-direction: column;
+}
+
